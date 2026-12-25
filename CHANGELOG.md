@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.0](https://github.com/JoshuaKGoldberg/octokit-from-auth/compare/0.3.4...0.4.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#484](https://github.com/JoshuaKGoldberg/octokit-from-auth/issues/484)) ([6780fe8](https://github.com/JoshuaKGoldberg/octokit-from-auth/commit/6780fe8230b5daa636c589122e61e8310a7cf228)), closes [#483](https://github.com/JoshuaKGoldberg/octokit-from-auth/issues/483), references [#439](https://github.com/JoshuaKGoldberg/octokit-from-auth/issues/439)
+
 ## [0.3.4](https://github.com/JoshuaKGoldberg/octokit-from-auth/compare/0.3.3...0.3.4) (2026-11-24)
 
 ### Bug Fixes
